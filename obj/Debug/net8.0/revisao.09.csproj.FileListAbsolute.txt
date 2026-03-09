@@ -1,0 +1,14 @@
+C:\Users\452132624\Documents\revisao.09\bin\Debug\net8.0\revisao.09.exe
+C:\Users\452132624\Documents\revisao.09\bin\Debug\net8.0\revisao.09.deps.json
+C:\Users\452132624\Documents\revisao.09\bin\Debug\net8.0\revisao.09.runtimeconfig.json
+C:\Users\452132624\Documents\revisao.09\bin\Debug\net8.0\revisao.09.dll
+C:\Users\452132624\Documents\revisao.09\bin\Debug\net8.0\revisao.09.pdb
+C:\Users\452132624\Documents\revisao.09\obj\Debug\net8.0\revisao.09.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452132624\Documents\revisao.09\obj\Debug\net8.0\revisao.09.AssemblyInfoInputs.cache
+C:\Users\452132624\Documents\revisao.09\obj\Debug\net8.0\revisao.09.AssemblyInfo.cs
+C:\Users\452132624\Documents\revisao.09\obj\Debug\net8.0\revisao.09.csproj.CoreCompileInputs.cache
+C:\Users\452132624\Documents\revisao.09\obj\Debug\net8.0\revisao.09.dll
+C:\Users\452132624\Documents\revisao.09\obj\Debug\net8.0\refint\revisao.09.dll
+C:\Users\452132624\Documents\revisao.09\obj\Debug\net8.0\revisao.09.pdb
+C:\Users\452132624\Documents\revisao.09\obj\Debug\net8.0\revisao.09.genruntimeconfig.cache
+C:\Users\452132624\Documents\revisao.09\obj\Debug\net8.0\ref\revisao.09.dll
